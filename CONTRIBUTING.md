@@ -4,6 +4,12 @@ Contributions improve NwauCore, the thin Julia wrapper around the MCHS/NWAU comm
 
 ## Before you start
 
+Read the [maintenance direction](README.md#maintenance-direction) before starting
+new work. Propose shared-wrapper features in the existing MCHS Julia consolidation
+track. Keep this repository's compatibility and security fixes scoped to verified
+direct-Git consumers; do not duplicate feature development or change package
+identity as part of the migration notice.
+
 Read the [README](README.md), [Julia project manifest](Project.toml), and [existing tests](test/runtests.jl). Explain how a change affects CSV validation, CLI argument construction, execution, or returned output paths.
 
 Search existing issues and pull requests to avoid duplicating work. Describe substantial proposals before implementation, and use repository issue or pull request templates when available. Small corrections can go directly into a focused pull request.
